@@ -1,0 +1,4 @@
+State,Educational_Issue_Index,Actual_Class,Predicted_Class,ANN_Predicted_Class,Actual_Priority,Predicted_Priority,ANN_Predicted_Priority,AIS_Random_Forest_Prediction,AIS_Decision_Tree_Prediction,AIS_Extra_Trees_Prediction,AIS_Gradient_Boosting_Prediction,AIS_SVM_Prediction,AIS_Logistic_Regression_Prediction,AIS_KNN_Prediction,AIS_Artificial_Neural_Network_Prediction,Predicted_Class_Probability,ANN_Confidence_Percentage,Prediction_Status,Selected_Model
+Uttar Pradesh,67.9302106112207,1,0,0,High,Low,Low,Low,Low,Low,Low,High,High,High,Low,56.84,55.94,Incorrect,AIS Random Forest
+Tamil Nadu,77.55883387945175,1,0,0,High,Low,Low,Low,Low,Low,Low,Low,Low,Low,Low,98.95,98.58,Incorrect,AIS Random Forest
+All States\UT,60.56196144613487,1,0,0,High,Low,Low,Low,Low,Low,Low,Low,High,High,Low,56.84,89.77,Incorrect,AIS Random Forest

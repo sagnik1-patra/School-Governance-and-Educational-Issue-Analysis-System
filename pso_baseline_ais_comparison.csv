@@ -1,0 +1,4 @@
+Algorithm,Accuracy,Precision,Recall,F1 Score
+Baseline Random Forest,0.3333333333,0.5,0.1666666667,0.25
+AIS Random Forest,0.0,0.0,0.0,0.0
+PSO Random Forest,0.0,0.0,0.0,0.0

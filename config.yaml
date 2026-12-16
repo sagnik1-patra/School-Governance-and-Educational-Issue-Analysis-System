@@ -1,0 +1,165 @@
+project:
+  name: School Governance and Educational Issue Analysis System
+  version: 2.0.0
+  task: Educational Issue Classification
+  description: State-wise educational issue discussion intensity analysis
+dataset:
+  file_name: 6_3_meetings_issues.xls
+  file_path: C:\Users\sagni\Downloads\School Governance and Educational Issue Analysis
+    System\6_3_meetings_issues.xls
+  sheet_name: Meetings_VEC_SMC
+  original_records: 13
+  cleaned_records: 12
+  state_column: states_ut
+  input_features:
+  - student_absenteeism
+  - availability_of_books
+  - community_participation
+  target_components:
+  - financial_issues
+  - infrastructure_matters
+  - teachers_shortage_absenteeism
+  - students_achievement
+  target_column: priority_class
+  number_of_features: 3
+preprocessing:
+  missing_value_strategy: median
+  feature_scaling: StandardScaler
+  target_scaling: Training Min-Max
+  random_state: 42
+  duplicate_removal: true
+  adaptive_classification: true
+  target_medians:
+  - 58.33
+  - 75.0
+  - 16.67
+  - 16.67
+classification:
+  number_of_classes: 2
+  class_names:
+  - Low
+  - High
+  class_mapping:
+    0: Low
+    1: High
+  thresholds:
+  - 55.6433888960401
+  target_min:
+    financial_issues: 0.0
+    infrastructure_matters: 0.0
+    teachers_shortage_absenteeism: 0.0
+    students_achievement: 0.0
+  target_max:
+    financial_issues: 87.5
+    infrastructure_matters: 91.67
+    teachers_shortage_absenteeism: 41.67
+    students_achievement: 66.67
+training:
+  training_samples: 9
+  testing_samples: 3
+  cross_validation_folds: 4
+  train_indices:
+  - 8
+  - 5
+  - 2
+  - 1
+  - 11
+  - 4
+  - 7
+  - 3
+  - 6
+  test_indices:
+  - 10
+  - 9
+  - 0
+machine_learning:
+  algorithms:
+  - Random Forest
+  - Decision Tree
+  - Extra Trees
+  - Gradient Boosting
+  - Support Vector Machine
+  - Logistic Regression
+  - K-Nearest Neighbors
+  best_model: Random Forest
+  selection_method: Training cross-validation macro F1
+  best_cv_f1: 0.9166666666666666
+  test_accuracy: 0.3333333333333333
+  failed_models: {}
+neural_network:
+  architecture:
+  - 32
+  - 16
+  - 8
+  - 2
+  hidden_activation: relu
+  output_activation: softmax
+  optimizer: Adam
+  learning_rate: 0.001
+  loss: sparse_categorical_crossentropy
+  epochs: 100
+  batch_size: 4
+  test_accuracy: 0.6666666865348816
+  test_loss: 1.0155553817749023
+evaluation:
+- Model: Support Vector Machine
+  Accuracy: 0.6666666667
+  Precision: 0.5
+  Recall: 0.3333333333
+  F1 Score: 0.4
+  CV F1 Score: 0.9166666667
+- Model: K-Nearest Neighbors
+  Accuracy: 0.6666666667
+  Precision: 0.5
+  Recall: 0.3333333333
+  F1 Score: 0.4
+  CV F1 Score: 0.9166666667
+- Model: Artificial Neural Network
+  Accuracy: 0.6666666667
+  Precision: 0.5
+  Recall: 0.3333333333
+  F1 Score: 0.4
+  CV F1 Score: null
+- Model: Random Forest
+  Accuracy: 0.3333333333
+  Precision: 0.5
+  Recall: 0.1666666667
+  F1 Score: 0.25
+  CV F1 Score: 0.9166666667
+- Model: Extra Trees
+  Accuracy: 0.3333333333
+  Precision: 0.5
+  Recall: 0.1666666667
+  F1 Score: 0.25
+  CV F1 Score: 0.75
+- Model: Logistic Regression
+  Accuracy: 0.3333333333
+  Precision: 0.5
+  Recall: 0.1666666667
+  F1 Score: 0.25
+  CV F1 Score: 0.9166666667
+- Model: Decision Tree
+  Accuracy: 0.0
+  Precision: 0.0
+  Recall: 0.0
+  F1 Score: 0.0
+  CV F1 Score: 0.9166666667
+- Model: Gradient Boosting
+  Accuracy: 0.0
+  Precision: 0.0
+  Recall: 0.0
+  F1 Score: 0.0
+  CV F1 Score: 0.9166666667
+limitations:
+- Small state-level dataset.
+- Priority labels are derived from issue values.
+- Results represent discussion intensity, not independently measured school quality.
+- Missing target components are estimated using training-set medians.
+- Cross-validation scores are conditional on the derived training labels.
+- No synthetic observations were generated.
+- No temporal forecasting was performed.
+output_files:
+  h5_model: model.h5
+  pkl_model: model.pkl
+  yaml_config: config.yaml
+  json_config: config.json

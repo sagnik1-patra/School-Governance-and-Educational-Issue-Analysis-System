@@ -1,0 +1,4 @@
+State,Educational_Issue_Index,Actual_Class,Predicted_Class,ANN_Predicted_Class,Actual_Priority,Predicted_Priority,ANN_Predicted_Priority,PSO_Random_Forest_Prediction,PSO_Decision_Tree_Prediction,PSO_Extra_Trees_Prediction,PSO_Gradient_Boosting_Prediction,PSO_SVM_Prediction,PSO_Logistic_Regression_Prediction,PSO_KNN_Prediction,PSO_Artificial_Neural_Network_Prediction,Predicted_Class_Probability,ANN_Max_Probability_Percentage,Prediction_Status,Selected_Model
+Uttar Pradesh,67.9302106112207,1,0,0,High,Low,Low,Low,Low,Low,Low,High,High,High,Low,59.66,55.94,Incorrect,PSO Random Forest
+Tamil Nadu,77.55883387945175,1,0,0,High,Low,Low,Low,Low,Low,Low,Low,Low,Low,Low,95.1,98.58,Incorrect,PSO Random Forest
+All States\UT,60.56196144613487,1,0,0,High,Low,Low,Low,Low,Low,Low,Low,High,High,Low,59.66,89.77,Incorrect,PSO Random Forest

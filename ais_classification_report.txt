@@ -1,0 +1,11 @@
+School Governance and Educational Issue Analysis System
+AIS CLONALG CLASSIFICATION REPORT
+
+              precision    recall  f1-score   support
+
+         Low       0.00      0.00      0.00       0.0
+        High       0.00      0.00      0.00       3.0
+
+    accuracy                           0.00       3.0
+   macro avg       0.00      0.00      0.00       3.0
+weighted avg       0.00      0.00      0.00       3.0
